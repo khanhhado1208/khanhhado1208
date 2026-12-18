@@ -1,18 +1,15 @@
-### Hi there, my name is Hà👋
+# Ha Do
 
-- 🔭 I’m a second-year master student at Turku university
-- 🌱 I’m currently learning stuff for my master program
-- 💬 Ask me about anything that I have known
-- ⚡ Fun fact: I'm lazy but not stupid
+I study Artificial Intelligence and Robotics at the University of Technology Nuremberg and am completing my MSc in Robotics and Autonomous Systems at the University of Turku (expected March 2027).
 
+My thesis asks when three simulated UAVs have collected enough evidence to stop surveying a river. A disconnected channel can remain unseen even when the shared map looks complete. I study that gap by comparing the planner's stopping decision with an independent reference mask.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/472454551799201794) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hakhanhdo/) 
+## Selected work
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=%23FFD43B) 
-![R](https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![JupyterLab](https://img.shields.io/badge/jupyterlab-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+- [River survey illustration](https://khanhhado1208.github.io/ha-portfolio/#/research) — synthetic example of shared mapping in simulation.
+- [Tello gate navigation](https://github.com/khanhhado1208/Tello-yolo-gate-navigation) — ROS 2 control using YOLO gate detections and PID alignment on an indoor course.
+- [Cat detection](https://github.com/khanhhado1208/Cat-Detection-with-TensorFlow-Object-Detection-API) — a TensorFlow object detection notebook and project report.
 
+I’m looking for working student and research internship opportunities in Germany or Finland.
 
+[Portfolio](https://khanhhado1208.github.io/ha-portfolio/) · [LinkedIn](https://www.linkedin.com/in/hakhanhdo/)
