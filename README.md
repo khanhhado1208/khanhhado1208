@@ -2,7 +2,7 @@
 
 I study Artificial Intelligence and Robotics at the University of Technology Nuremberg and am completing my MSc in Robotics and Autonomous Systems at the University of Turku (expected March 2027).
 
-My thesis asks when three simulated UAVs have collected enough evidence to stop surveying a river. A disconnected channel can remain unseen even when the shared map looks complete. I study that gap by comparing the planner's stopping decision with an independent reference mask.
+My thesis asks when three simulated UAVs have collected enough evidence to stop surveying a river. A disconnected channel can remain unseen even when the shared map looks complete. I study that gap by comparing the planner's stopping decision with a reference water mask used for evaluation.
 
 ## Selected work
 
