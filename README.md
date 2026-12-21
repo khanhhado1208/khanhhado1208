@@ -6,7 +6,7 @@ My MSc research studies frontier-based river surveying with three simulated UAVs
 
 ## Selected work
 
-- [River survey illustration](https://khanhhado1208.github.io/ha-portfolio/#/research) — synthetic example of shared mapping in simulation.
+- [Multi-UAV semantic river survey](https://github.com/khanhhado1208/multi-uav-frontier-river-survey) — frontier planning, a runnable Python example and recorded outcomes from 90 simulation runs.
 - [Tello gate navigation](https://github.com/khanhhado1208/Tello-yolo-gate-navigation) — ROS 2 control using YOLO gate detections and PID alignment on an indoor course.
 - [Cat detection](https://github.com/khanhhado1208/Cat-Detection-with-TensorFlow-Object-Detection-API) — a TensorFlow object detection notebook and project report.
 
