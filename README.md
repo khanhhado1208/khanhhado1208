@@ -12,4 +12,4 @@ My MSc research studies frontier-based river surveying with three simulated UAVs
 
 I’m looking for working student and research internship opportunities in Germany or Finland.
 
-[Portfolio](https://khanhhado1208.github.io/ha-portfolio/) · [LinkedIn](https://www.linkedin.com/in/hakhanhdo/)
+[Robotics portfolio](https://khanhhado1208.github.io/ha-portfolio/) · [LinkedIn](https://www.linkedin.com/in/hakhanhdo/)
